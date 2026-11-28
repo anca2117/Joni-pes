@@ -13,8 +13,22 @@
       "version": "v1",
       "device": "LOW",
       "resolution": "40K",
+      "fps": "30",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_LOW_40K_30FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "LOW",
+      "resolution": "40K",
       "fps": "60",
       "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_LOW_40K_60FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "LOW",
+      "resolution": "50K",
+      "fps": "30",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_LOW_50K_30FPS.zip"
     },
     {
       "version": "v1",
@@ -27,8 +41,22 @@
       "version": "v1",
       "device": "LOW",
       "resolution": "60K",
+      "fps": "30",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_LOW_60K_30FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "LOW",
+      "resolution": "60K",
       "fps": "60",
       "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_LOW_60K_60FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "MID",
+      "resolution": "60K",
+      "fps": "30",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_MID_60K_30FPS.zip"
     },
     {
       "version": "v1",
@@ -40,6 +68,20 @@
     {
       "version": "v1",
       "device": "MID",
+      "resolution": "60K",
+      "fps": "90",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_MID_60K_90FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "MID",
+      "resolution": "70K",
+      "fps": "30",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_MID_70K_30FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "MID",
       "resolution": "70K",
       "fps": "60",
       "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_MID_70K_60FPS.zip"
@@ -47,9 +89,37 @@
     {
       "version": "v1",
       "device": "MID",
+      "resolution": "70K",
+      "fps": "90",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_MID_70K_90FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "MID",
+      "resolution": "80K",
+      "fps": "30",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_MID_80K_30FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "MID",
       "resolution": "80K",
       "fps": "60",
       "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_MID_80K_60FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "MID",
+      "resolution": "80K",
+      "fps": "90",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_MID_80K_90FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "HIGH",
+      "resolution": "80K",
+      "fps": "30",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_HIGH_80K_30FPS.zip"
     },
     {
       "version": "v1",
@@ -69,8 +139,36 @@
       "version": "v1",
       "device": "HIGH",
       "resolution": "90K",
+      "fps": "30",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_HIGH_90K_30FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "HIGH",
+      "resolution": "90K",
+      "fps": "60",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_HIGH_90K_60FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "HIGH",
+      "resolution": "90K",
       "fps": "90",
       "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_HIGH_90K_90FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "HIGH",
+      "resolution": "100K",
+      "fps": "30",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_HIGH_100K_30FPS.zip"
+    },
+    {
+      "version": "v1",
+      "device": "HIGH",
+      "resolution": "100K",
+      "fps": "60",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_V1_HIGH_100K_60FPS.zip"
     },
     {
       "version": "v1",
