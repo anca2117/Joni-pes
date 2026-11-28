@@ -1,0 +1,73 @@
+{
+  "mods": [
+    {
+      "id": "efootball",
+      "name": "eFootball 2024",
+      "desc": "Konami • PES Mobile",
+      "url_image": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/efootball_banner.jpg",
+      "is_locked": false
+    }
+  ],
+  "efootball_configs": [
+    {
+      "device": "LOW",
+      "resolution": "40K",
+      "fps": "60",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_LOW_40K_60FPS_v1.zip"
+    },
+    {
+      "device": "LOW",
+      "resolution": "50K",
+      "fps": "60",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_LOW_50K_60FPS_v1.zip"
+    },
+    {
+      "device": "LOW",
+      "resolution": "60K",
+      "fps": "60",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_LOW_60K_60FPS_v1.zip"
+    },
+    {
+      "device": "MID",
+      "resolution": "60K",
+      "fps": "60",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_MID_60K_60FPS_v1.zip"
+    },
+    {
+      "device": "MID",
+      "resolution": "70K",
+      "fps": "60",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_MID_70K_60FPS_v1.zip"
+    },
+    {
+      "device": "MID",
+      "resolution": "80K",
+      "fps": "60",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_MID_80K_60FPS_v1.zip"
+    },
+    {
+      "device": "HIGH",
+      "resolution": "80K",
+      "fps": "60",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_HIGH_80K_60FPS_v1.zip"
+    },
+    {
+      "device": "HIGH",
+      "resolution": "80K",
+      "fps": "90",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_HIGH_80K_90FPS_v1.zip"
+    },
+    {
+      "device": "HIGH",
+      "resolution": "90K",
+      "fps": "90",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_HIGH_90K_90FPS_v1.zip"
+    },
+    {
+      "device": "HIGH",
+      "resolution": "100K",
+      "fps": "90",
+      "url": "https://raw.githubusercontent.com/anca2117/Joni-pes/main/configs/EFOOTBALL_HIGH_100K_90FPS_v1.zip"
+    }
+  ]
+}
